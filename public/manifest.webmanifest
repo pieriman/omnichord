@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Omnichord Studio",
+  "short_name": "Omnichord",
+  "description": "Sintetizzatore polifonico con accordi, strumplate, tastiera, theremin, Piano Roll bloccato sugli accordi, drum machine ed export WAV/MIDI/JSON.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#FAF7F0",
+  "background_color": "#FAF7F0",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FAF7F0"/>
+  <rect x="40" y="72" width="432" height="368" fill="#181818"/>
+  <rect x="28" y="60" width="432" height="368" fill="#FAF7F0" stroke="#181818" stroke-width="18"/>
+  <!-- Chord pads -->
+  <rect x="64" y="104" width="60" height="44" fill="#E85D4A" stroke="#181818" stroke-width="10"/>
+  <rect x="136" y="104" width="60" height="44" fill="#FFB511" stroke="#181818" stroke-width="10"/>
+  <rect x="208" y="104" width="60" height="44" fill="#0078BF" stroke="#181818" stroke-width="10"/>
+  <rect x="64" y="164" width="60" height="44" fill="#0078BF" stroke="#181818" stroke-width="10"/>
+  <rect x="136" y="164" width="60" height="44" fill="#FF48B0" stroke="#181818" stroke-width="10"/>
+  <rect x="208" y="164" width="60" height="44" fill="#4DB870" stroke="#181818" stroke-width="10"/>
+  <!-- Strumplate bars -->
+  <rect x="308" y="104" width="116" height="278" fill="#FFB511" stroke="#181818" stroke-width="12"/>
+  <line x1="324" y1="142" x2="408" y2="142" stroke="#181818" stroke-width="10"/>
+  <line x1="324" y1="184" x2="408" y2="184" stroke="#181818" stroke-width="10"/>
+  <line x1="324" y1="226" x2="408" y2="226" stroke="#181818" stroke-width="10"/>
+  <line x1="324" y1="268" x2="408" y2="268" stroke="#181818" stroke-width="10"/>
+  <line x1="324" y1="310" x2="408" y2="310" stroke="#181818" stroke-width="10"/>
+  <line x1="324" y1="352" x2="408" y2="352" stroke="#181818" stroke-width="10"/>
+  <!-- Speaker grille dots -->
+  <circle cx="94" cy="276" r="14" fill="#181818"/>
+  <circle cx="144" cy="276" r="14" fill="#181818"/>
+  <circle cx="194" cy="276" r="14" fill="#181818"/>
+  <circle cx="244" cy="276" r="14" fill="#181818"/>
+  <circle cx="94" cy="326" r="14" fill="#181818"/>
+  <circle cx="144" cy="326" r="14" fill="#181818"/>
+  <circle cx="194" cy="326" r="14" fill="#181818"/>
+  <circle cx="244" cy="326" r="14" fill="#181818"/>
+  <circle cx="94" cy="376" r="14" fill="#FF48B0"/>
+  <circle cx="144" cy="376" r="14" fill="#0078BF"/>
+  <circle cx="194" cy="376" r="14" fill="#FFB511"/>
+  <circle cx="244" cy="376" r="14" fill="#181818"/>
+</svg>

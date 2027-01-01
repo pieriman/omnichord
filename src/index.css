@@ -1,0 +1,200 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'PP Mori';
+  src: url('./assets/fonts/PPMori-Extralight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Mori';
+  src: url('./assets/fonts/PPMori-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Mori';
+  src: url('./assets/fonts/PPMori-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Mori';
+  src: url('./assets/fonts/PPMori-Semibold.woff2') format('woff2');
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Mori';
+  src: url('./assets/fonts/PPMori-Black.woff2') format('woff2');
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'PP Mori', 'Manrope', sans-serif;
+  --font-weight-bold: 600;
+}
+
+@layer base {
+  :root {
+    font-family: 'PP Mori', 'Manrope', sans-serif;
+    --riso-paper: #FAF7F0;
+    --riso-ink: #181818;
+    --riso-pink: #FF48B0;
+    --riso-blue: #0078BF;
+    --riso-yellow: #FFB511;
+    --riso-terracotta: #E85D4A;
+    --riso-green: #4DB870;
+    --riso-teal: #2E8B78;
+  }
+
+  /* Strict zero-radius ONLY in RISO print-shop mode */
+  body[data-theme="riso"] *:not(.joypad-round) {
+    border-radius: 0 !important;
+  }
+
+  body[data-theme="rally"] .riso-box {
+    border-radius: 18px;
+  }
+
+  body[data-theme="rally"] .riso-btn {
+    border-radius: 12px;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    font-family: 'PP Mori', 'Manrope', sans-serif;
+    background-color: #FAF7F0;
+    color: #181818;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  html.dark body,
+  html.dark #root {
+    background-color: #12141E;
+    color: #FAF7F0;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.riso-box {
+  background-color: #FAF7F0;
+  color: #181818;
+  border: 2px solid #181818;
+  box-shadow: 4px 4px 0 #FF48B0;
+}
+
+html.dark .riso-box {
+  background-color: #1A1D2B;
+  color: #FAF7F0;
+  border: 2px solid #FAF7F0;
+  box-shadow: 4px 4px 0 #FF48B0;
+}
+
+.riso-btn {
+  background-color: #FAF7F0;
+  color: #181818;
+  border: 2px solid #181818;
+  box-shadow: 3px 3px 0 #181818;
+  transition: transform 0.12s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.riso-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #FF48B0;
+}
+
+.riso-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #181818;
+}
+
+html.dark .riso-btn {
+  background-color: #1A1D2B;
+  color: #FAF7F0;
+  border: 2px solid #FAF7F0;
+  box-shadow: 3px 3px 0 #0078BF;
+}
+
+html.dark .riso-btn:hover {
+  box-shadow: 4px 4px 0 #FF48B0;
+}
+
+body[data-theme="rally"] .riso-box {
+  background-color: rgba(251, 248, 241, 0.96);
+  color: #1E242E;
+  border: 1px solid rgba(30, 36, 46, 0.14);
+  box-shadow: 0 12px 30px rgba(24, 30, 42, 0.16);
+}
+
+html.dark body[data-theme="rally"] .riso-box {
+  background-color: rgba(24, 30, 44, 0.95);
+  color: #F7F4EC;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38);
+}
+
+body[data-theme="rally"] .riso-btn {
+  background-color: rgba(251, 248, 241, 0.92);
+  backdrop-filter: blur(10px);
+  color: #1E242E;
+  border: 1px solid rgba(30, 36, 46, 0.16);
+  box-shadow: 0 4px 12px rgba(20, 26, 38, 0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+body[data-theme="rally"] .riso-btn:hover {
+  transform: translateY(-1px);
+  background-color: #FFFFFF;
+  box-shadow: 0 7px 16px rgba(20, 26, 38, 0.16);
+}
+
+body[data-theme="rally"] .riso-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 6px rgba(20, 26, 38, 0.12);
+}
+
+html.dark body[data-theme="rally"] .riso-btn {
+  background-color: rgba(28, 35, 50, 0.88);
+  color: #F7F4EC;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.32);
+}
+
+html.dark body[data-theme="rally"] .riso-btn:hover {
+  background-color: rgba(38, 46, 66, 0.96);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.42);
+}
